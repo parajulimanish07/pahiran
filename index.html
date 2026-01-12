@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PAHIRAN - Timeless elegance meets classic sophistication. Discover our curated collection of old money style clothing.">
+    <meta name="keywords" content="clothing, fashion, apparel, PAHIRAN, nepali clothing, old money style, classic fashion, sophisticated clothing">
+    <meta name="author" content="PAHIRAN">
+    <title>PAHIRAN - Timeless Elegance & Classic Style</title>
+    
+    <!-- Google Fonts for elegant typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-90s-pattern" style="font-family: 'Inter', sans-serif; background-color: #FAF7F2;">
+    <!-- Navigation -->
+    <nav class="bg-90s-pattern backdrop-blur-sm border-b" style="background-color: #FAF7F2; border-color: #722F37; border-width: 2px;" sticky top-0 z-50>
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="index.html" class="text-3xl font-bold" style="font-family: 'Playfair Display', serif; color: #722F37; letter-spacing: 2px;">PAHIRAN</a>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-10">
+                    <a href="index.html" class="font-medium tracking-wide transition-colors" style="color: #2C4A3E;">Home</a>
+                    <a href="products.html" class="font-medium tracking-wide transition-colors" style="color: #2C4A3E;">Collection</a>
+                    <a href="cart.html" class="font-medium relative transition-colors" style="color: #2C4A3E;">
+                        Cart
+                        <span id="cart-count" class="absolute -top-2 -right-2 text-xs rounded-full w-5 h-5 flex items-center justify-center" style="background-color: #722F37; color: #F5E6D3;">0</span>
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" style="color: #2C4A3E;">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Navigation -->
+            <div id="mobile-menu" class="hidden md:hidden pb-4">
+                <a href="index.html" class="block py-2" style="color: #2C4A3E;">Home</a>
+                <a href="products.html" class="block py-2" style="color: #2C4A3E;">Collection</a>
+                <a href="cart.html" class="block py-2 relative" style="color: #2C4A3E;">
+                    Cart
+                    <span id="cart-count-mobile" class="ml-2 text-xs rounded-full px-2 py-1" style="background-color: #722F37; color: #F5E6D3;">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Banner -->
+    <section class="relative py-24 md:py-32 overflow-hidden" style="background: linear-gradient(135deg, #F5E6D3 0%, #E8DCC6 50%, #FAF7F2 100%);">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute inset-0" style="background-image: repeating-linear-gradient(45deg, transparent, transparent 20px, rgba(114, 47, 55, 0.1) 20px, rgba(114, 47, 55, 0.1) 40px);"></div>
+        </div>
+        <div class="container mx-auto px-4 text-center relative z-10">
+            <p class="text-sm uppercase tracking-widest mb-4" style="font-family: 'Inter', sans-serif; letter-spacing: 3px; color: #722F37;">Timeless Elegance</p>
+            <h1 class="text-5xl md:text-7xl font-bold mb-6" style="font-family: 'Playfair Display', serif; color: #2C4A3E; line-height: 1.1;">
+                Old Money<br/>Classic Style
+            </h1>
+            <p class="text-xl md:text-2xl mb-10 max-w-2xl mx-auto font-light" style="color: #3D3D3D;">
+                Curated collection of sophisticated pieces that define timeless elegance
+            </p>
+            <a href="products.html" class="inline-block px-10 py-4 rounded-sm font-medium tracking-wide transition-all duration-300 uppercase text-sm" style="background-color: #722F37; color: #F5E6D3; border: 2px solid #722F37;">
+                Explore Collection
+            </a>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="py-20" style="background-color: #FAF7F2;">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <p class="text-sm uppercase tracking-widest mb-3" style="color: #722F37;">Our Collection</p>
+                <h2 class="text-4xl md:text-5xl font-bold" style="font-family: 'Playfair Display', serif; color: #2C4A3E;">
+                    Featured Pieces
+                </h2>
+                <div class="w-24 h-px mx-auto mt-6" style="background-color: #C9A961;"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8" id="featured-products">
+                <!-- Products will be loaded here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Story -->
+    <section class="py-20" style="background: linear-gradient(180deg, #E8DCC6 0%, #F5E6D3 100%);">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6" style="font-family: 'Playfair Display', serif; color: #2C4A3E;">
+                    Timeless Sophistication
+                </h2>
+                <p class="text-lg leading-relaxed mb-8 font-light" style="color: #3D3D3D;">
+                    PAHIRAN embodies the essence of old money elegance—where classic design meets 
+                    refined craftsmanship. Each piece in our collection is carefully curated to 
+                    reflect timeless sophistication, quality materials, and understated luxury.
+                </p>
+                <p class="text-base leading-relaxed font-light" style="color: #722F37;">
+                    We believe in investing in pieces that transcend trends, creating a wardrobe 
+                    that speaks to enduring style and quiet confidence.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="py-20" style="background-color: #2C4A3E; color: #F5E6D3;">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4" style="font-family: 'Playfair Display', serif;">Stay Informed</h2>
+            <p class="mb-8 max-w-md mx-auto" style="color: #E8DCC6;">Subscribe to receive updates on new arrivals and exclusive offers</p>
+            <form id="newsletter-form" class="max-w-md mx-auto flex gap-2">
+                <input type="email" placeholder="Enter your email" required 
+                       class="flex-1 px-5 py-3 rounded-sm focus:outline-none focus:ring-2" style="background-color: #FAF7F2; color: #3D3D3D; border: 2px solid #C9A961;">
+                <button type="submit" class="px-8 py-3 rounded-sm font-medium transition uppercase text-sm tracking-wide" style="background-color: #722F37; color: #F5E6D3; border: 2px solid #722F37;">
+                    Subscribe
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-16" style="background-color: #1B263B; color: #E8DCC6;">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+                <div>
+                    <h3 class="text-3xl font-bold mb-4" style="font-family: 'Playfair Display', serif; letter-spacing: 2px; color: #F5E6D3;">PAHIRAN</h3>
+                    <p class="text-sm leading-relaxed" style="color: #C9A961;">Timeless elegance meets classic sophistication</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4 uppercase text-xs tracking-wider" style="color: #F5E6D3;">Navigation</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="index.html" class="transition-colors" style="color: #E8DCC6;">Home</a></li>
+                        <li><a href="products.html" class="transition-colors" style="color: #E8DCC6;">Collection</a></li>
+                        <li><a href="cart.html" class="transition-colors" style="color: #E8DCC6;">Cart</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4 uppercase text-xs tracking-wider" style="color: #F5E6D3;">Support</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="transition-colors" style="color: #E8DCC6;">Contact Us</a></li>
+                        <li><a href="#" class="transition-colors" style="color: #E8DCC6;">Shipping</a></li>
+                        <li><a href="#" class="transition-colors" style="color: #E8DCC6;">Returns</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4 uppercase text-xs tracking-wider" style="color: #F5E6D3;">Connect</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="transition-colors" style="color: #C9A961;"><i class="fab fa-facebook text-lg"></i></a>
+                        <a href="#" class="transition-colors" style="color: #C9A961;"><i class="fab fa-instagram text-lg"></i></a>
+                        <a href="#" class="transition-colors" style="color: #C9A961;"><i class="fab fa-twitter text-lg"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t mt-12 pt-8 text-center text-sm" style="border-color: #722F37;">
+                <p style="color: #C9A961;">&copy; 2024 PAHIRAN. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/data.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/home.js"></script>
+</body>
+</html>

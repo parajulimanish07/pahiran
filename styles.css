@@ -1,0 +1,273 @@
+/* Custom Styles for PAHIRAN Ecommerce - 90s Old Money Aesthetic */
+
+/* 90s Old Money Color Palette */
+:root {
+    --burgundy: #722F37;
+    --deep-green: #2C4A3E;
+    --navy: #1B263B;
+    --cream: #F5E6D3;
+    --beige: #E8DCC6;
+    --gold: #C9A961;
+    --charcoal: #3D3D3D;
+    --warm-white: #FAF7F2;
+    --dark-burgundy: #5A1F26;
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--warm-white);
+    background-image: 
+        repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(114, 47, 55, 0.03) 2px, rgba(114, 47, 55, 0.03) 4px),
+        repeating-linear-gradient(90deg, transparent, transparent 2px, rgba(114, 47, 55, 0.03) 2px, rgba(114, 47, 55, 0.03) 4px);
+}
+
+/* Product card hover effect - 90s refined */
+.product-card {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 1px solid rgba(114, 47, 55, 0.1);
+    background: var(--warm-white);
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--burgundy);
+    box-shadow: 0 8px 24px rgba(114, 47, 55, 0.15);
+}
+
+/* Elegant image transitions */
+.product-card img {
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Image gallery */
+.image-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 10px;
+}
+
+.image-gallery-main {
+    grid-column: 1 / -1;
+}
+
+.image-gallery-thumb {
+    cursor: pointer;
+    opacity: 0.7;
+    transition: opacity 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.image-gallery-thumb:hover,
+.image-gallery-thumb.active {
+    opacity: 1;
+    border-color: var(--burgundy);
+}
+
+/* Loading spinner - 90s style */
+.spinner {
+    border: 3px solid var(--cream);
+    border-top: 3px solid var(--burgundy);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+    margin: 20px auto;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Cart item animation */
+.cart-item-enter {
+    animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Button hover effects */
+.btn-primary {
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    transform: scale(1.05);
+}
+
+/* Form input focus - 90s style */
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    ring: 2px;
+    ring-color: var(--burgundy);
+    border-color: var(--burgundy);
+}
+
+/* Responsive image */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Star rating - 90s gold */
+.star-rating {
+    color: var(--gold);
+}
+
+.star-rating .empty {
+    color: var(--beige);
+}
+
+/* Discount badge - 90s style */
+.discount-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: var(--burgundy);
+    color: var(--cream);
+    padding: 6px 10px;
+    border-radius: 2px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    box-shadow: 0 2px 8px rgba(114, 47, 55, 0.3);
+}
+
+/* Accessibility improvements */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+}
+
+/* Skip to main content link */
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background: var(--burgundy);
+    color: var(--cream);
+    padding: 8px;
+    text-decoration: none;
+    z-index: 100;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+/* Mobile menu animation */
+#mobile-menu {
+    transition: max-height 0.3s ease;
+}
+
+/* Product variant selection - 90s refined */
+.variant-option {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 2px solid var(--beige);
+    background: var(--warm-white);
+}
+
+.variant-option:hover {
+    border-color: var(--deep-green);
+    background: var(--cream);
+}
+
+.variant-option.selected {
+    border-color: var(--burgundy);
+    background-color: var(--cream);
+    color: var(--burgundy);
+    font-weight: 600;
+}
+
+/* Quantity selector - 90s elegant */
+.quantity-selector {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.quantity-btn {
+    width: 36px;
+    height: 36px;
+    border: 2px solid var(--beige);
+    background: var(--warm-white);
+    border-radius: 2px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    color: var(--charcoal);
+}
+
+.quantity-btn:hover {
+    background: var(--cream);
+    border-color: var(--burgundy);
+    color: var(--burgundy);
+}
+
+/* Toast notification - 90s elegant styling */
+.toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: var(--burgundy);
+    color: var(--cream);
+    padding: 16px 24px;
+    border-radius: 2px;
+    box-shadow: 0 8px 16px rgba(114, 47, 55, 0.3);
+    z-index: 1000;
+    animation: slideUp 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    border-left: 4px solid var(--gold);
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(100px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* 90s Background Pattern */
+.bg-90s-pattern {
+    background-color: var(--warm-white);
+    background-image: 
+        repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(114, 47, 55, 0.02) 10px, rgba(114, 47, 55, 0.02) 20px),
+        repeating-linear-gradient(-45deg, transparent, transparent 10px, rgba(44, 74, 62, 0.02) 10px, rgba(44, 74, 62, 0.02) 20px);
+}
+
+/* Print styles */
+@media print {
+    nav, footer, .no-print {
+        display: none;
+    }
+}
